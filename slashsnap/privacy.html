@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SlashSnap — Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #4f46e5;
+        --badge-bg: #ecfdf5;
+        --badge-text: #047857;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0f19;
+          --card: #111827;
+          --border: #1f2937;
+          --text: #f8fafc;
+          --muted: #94a3b8;
+          --accent: #818cf8;
+          --badge-bg: rgba(16, 185, 129, 0.16);
+          --badge-text: #6ee7b7;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 40px 20px 72px;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 40px 44px;
+      }
+      .badge {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: var(--badge-bg);
+        color: var(--badge-text);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+      }
+      h1 {
+        margin: 14px 0 6px;
+        font-size: 30px;
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+      }
+      .meta {
+        margin: 0 0 28px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+      h2 {
+        margin: 28px 0 10px;
+        font-size: 18px;
+        letter-spacing: -0.01em;
+      }
+      p, li {
+        font-size: 15px;
+        color: var(--muted);
+      }
+      strong { color: var(--text); }
+      ul { padding-left: 20px; }
+      li { margin-bottom: 8px; }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 13px;
+        padding: 2px 6px;
+        border-radius: 6px;
+        background: rgba(99, 102, 241, 0.12);
+        color: var(--accent);
+      }
+      .summary-box {
+        border: 1px solid var(--border);
+        border-left: 4px solid var(--accent);
+        border-radius: 12px;
+        padding: 16px 20px;
+        margin: 20px 0 28px;
+      }
+      .summary-box p { margin: 0; }
+      footer {
+        margin-top: 36px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border);
+        font-size: 13px;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span class="badge">100% Local · Zero Telemetry</span>
+      <h1>SlashSnap Privacy Policy</h1>
+      <p class="meta">Effective Date: December 23, 2026 · Version 1.0</p>
+
+      <div class="summary-box">
+        <p>
+          <strong>Plain-English Summary:</strong> SlashSnap runs 100% locally inside your Chrome
+          browser. We do not collect, transmit, sell, log, or store your keystrokes, snippets,
+          browsing history, or personal data on any external server.
+        </p>
+      </div>
+
+      <h2>1. Data We Collect</h2>
+      <p>
+        <strong>None.</strong> SlashSnap does not require an account, does not contain analytics
+        or tracking scripts, and does not send any user content or telemetry over the network.
+      </p>
+
+      <h2>2. How Your Snippets &amp; Settings Are Stored</h2>
+      <ul>
+        <li>
+          <strong>Local Browser Storage:</strong> All snippets, folders, preferences, paused site
+          hostnames, and local "Time Saved" counters are stored exclusively on your device using
+          Chrome's built-in <code>chrome.storage.local</code> API.
+        </li>
+        <li>
+          <strong>Optional Chrome Sync:</strong> If you explicitly enable "Optional Chrome Profile
+          Sync" inside SlashSnap Settings, lightweight snippet sets are mirrored to your signed-in
+          Chrome profile via Google Chrome's native <code>chrome.storage.sync</code> API, governed
+          by your Google Chrome privacy settings. This option is turned off by default.
+        </li>
+        <li>
+          <strong>Local Backups:</strong> When you export snippets as JSON or CSV, files are
+          generated entirely inside your browser and saved directly to your computer.
+        </li>
+      </ul>
+
+      <h2>3. Typing &amp; Sensitive Field Protections</h2>
+      <p>
+        To expand slash triggers (such as <code>/followup</code> or <code>//</code>), SlashSnap
+        inspects text immediately preceding the text cursor only inside standard editable fields on
+        pages where you have granted access. Text is processed transiently in memory and is never
+        persisted or transmitted anywhere.
+      </p>
+      <p>
+        <strong>Strict Sensitive-Field Immunity:</strong> SlashSnap automatically ignores and never
+        activates inside <code>&lt;input type="password"&gt;</code>, credit-card fields
+        (<code>autocomplete="cc-*"</code>), one-time verification code inputs
+        (<code>autocomplete="one-time-code"</code>), or read-only/non-text controls.
+      </p>
+
+      <h2>4. Clipboard Access</h2>
+      <p>
+        If you create a snippet containing the optional <code>{{clipboard}}</code> variable,
+        SlashSnap reads your current clipboard text locally at the exact moment you trigger that
+        snippet so it can paste the value into your active text box. Clipboard data is never stored
+        or sent outside your browser.
+      </p>
+
+      <h2>5. Chrome Permissions Explained</h2>
+      <ul>
+        <li>
+          <code>storage</code>: Saves your snippets, folders, settings, and local usage stats on
+          your device.
+        </li>
+        <li>
+          <code>scripting</code> &amp; <code>activeTab</code>: Injects SlashSnap's local text
+          expansion script into the active tab or pages where you choose to enable expansion.
+        </li>
+        <li>
+          <code>optional_host_permissions</code> (<code>http://*/*</code>,
+          <code>https://*/*</code>): Requested only when you click "Enable on All Websites" so
+          triggers work automatically across web apps like Gmail, LinkedIn, Slack, Notion, and CRMs.
+          You may revoke this permission or pause individual websites at any time.
+        </li>
+      </ul>
+
+      <h2>6. Third-Party Services &amp; Data Sharing</h2>
+      <p>
+        SlashSnap v1.0 makes zero external network requests, uses zero third-party ad networks, and
+        never transfers or sells user data to third parties. SlashSnap complies with the Chrome Web
+        Store User Data Policy, including the Limited Use requirements.
+      </p>
+
+      <h2>7. Deleting Your Data</h2>
+      <p>
+        Because all data is stored locally inside your browser profile, you can delete individual
+        snippets at any time in the Snippet Manager, or remove all data permanently by uninstalling
+        the SlashSnap extension from Chrome.
+      </p>
+
+      <h2>8. Contact &amp; Support</h2>
+      <p>
+        If you have questions about this Privacy Policy or SlashSnap's local-only architecture,
+        please reach out via the support contact link listed on SlashSnap's official Chrome Web
+        Store listing page.
+      </p>
+
+      <footer>
+        SlashSnap — Universal 100% Local Text Expander &amp; Snippet Manager (Manifest V3).
+      </footer>
+    </main>
+  </body>
+</html>
