@@ -1,211 +1,174 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TabSnap — Privacy Policy</title>
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
-      --brand: #0284c7;
-      --accent-bg: #ecfdf5;
-      --accent-border: #a7f3d0;
-      --accent-text: #065f46;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-    .container {
-      max-width: 780px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 36px 40px;
-      box-shadow: 0 8px 30px rgba(15, 23, 42, 0.05);
-    }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: var(--accent-bg);
-      border: 1px solid var(--accent-border);
-      color: var(--accent-text);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
-    }
-    h1 {
-      margin: 14px 0 6px;
-      font-size: 30px;
-      letter-spacing: -0.03em;
-      line-height: 1.2;
-    }
-    .meta {
-      margin: 0 0 24px;
-      font-size: 14px;
-      color: var(--muted);
-    }
-    .summary-box {
-      background: #f0f9ff;
-      border: 1px solid #bae6fd;
-      border-radius: 12px;
-      padding: 18px 20px;
-      margin-bottom: 28px;
-    }
-    .summary-box strong { color: #0369a1; }
-    h2 {
-      margin: 28px 0 10px;
-      font-size: 19px;
-      letter-spacing: -0.02em;
-    }
-    p, li { color: #334155; font-size: 15px; }
-    ul { padding-left: 20px; margin: 10px 0; }
-    li { margin-bottom: 6px; }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 14px 0;
-      font-size: 14px;
-    }
-    th, td {
-      text-align: left;
-      padding: 10px 12px;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-    th {
-      background: #f8fafc;
-      color: #0f172a;
-      font-weight: 700;
-    }
-    code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 13px;
-      background: #f1f5f9;
-      padding: 2px 6px;
-      border-radius: 5px;
-      color: #0f172a;
-    }
-    footer {
-      margin-top: 32px;
-      padding-top: 18px;
-      border-top: 1px solid var(--border);
-      font-size: 13px;
-      color: var(--muted);
-    }
-    @media (max-width: 600px) {
-      .card { padding: 24px 20px; }
-    }
-  </style>
-</head>
-<body>
-  <main class="container">
-    <article class="card">
-      <div class="badge">Zero Host Permissions &bull; 100% Local Storage</div>
-      <h1>TabSnap Privacy Policy</h1>
-      <p class="meta">Effective Date: December 23, 2026 &bull; Applies to TabSnap Chrome Extension (Manifest V3)</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TabSnap — Privacy Policy</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <main class="page-doc">
+      <nav class="doc-nav" aria-label="Breadcrumb">
+        <a class="back-link" href="../index.html">
+          <span class="arrow" aria-hidden="true">&larr;</span> SnapTools
+        </a>
+        <span class="doc-product">TabSnap</span>
+      </nav>
 
-      <div class="summary-box">
-        <strong>Plain-English Summary:</strong> TabSnap runs 100% locally inside your browser. It requests <strong>zero host permissions</strong>, never injects scripts into web pages, cannot read website content, has no cloud servers, and never collects, tracks, sells, or transmits your browsing history, tabs, or workspaces anywhere.
-      </div>
+      <article class="doc-content">
+        <header class="doc-header">
+          <p class="eyebrow">Zero Host Permissions &bull; 100% Local Storage</p>
+          <h1>TabSnap Privacy Policy</h1>
+          <p class="doc-meta">
+            Effective Date: December 23, 2026 &bull; Applies to TabSnap Chrome Extension (Manifest
+            V3)
+          </p>
+        </header>
 
-      <h2>1. Data We Do NOT Collect</h2>
-      <p>TabSnap does not operate any remote backend, analytics endpoint, crash reporter, or advertising SDK. Specifically, TabSnap NEVER collects or transmits:</p>
-      <ul>
-        <li>Your open tabs, URLs, tab titles, or browsing history</li>
-        <li>Your saved workspaces, safety snapshots, or whitelist domains</li>
-        <li>Website page contents, form inputs, cookies, or credentials</li>
-        <li>Personal identifiers, IP addresses, device fingerprints, or usage analytics</li>
-      </ul>
+        <aside class="summary" aria-label="Summary">
+          <p>
+            <strong>Plain-English Summary:</strong> TabSnap runs 100% locally inside your browser.
+            It requests <strong>zero host permissions</strong>, never injects scripts into web
+            pages, cannot read website content, has no cloud servers, and never collects, tracks,
+            sells, or transmits your browsing history, tabs, or workspaces anywhere.
+          </p>
+        </aside>
 
-      <h2>2. Zero Host Permissions &amp; Native Tab Suspension</h2>
-      <p>
-        Unlike traditional tab managers or legacy tab suspenders, TabSnap declares <strong>zero <code>host_permissions</code></strong> and <strong>zero <code>content_scripts</code></strong> in its Chrome Manifest V3 configuration. Chrome itself enforces that TabSnap cannot inspect or modify the DOM of any website you visit.
-      </p>
-      <p>
-        To save memory, TabSnap uses Chrome's built-in <code>chrome.tabs.discard()</code> API rather than redirecting your tabs to custom extension placeholder URLs. Your tabs retain their original URLs inside Chrome and remain safe even if TabSnap is disabled or uninstalled.
-      </p>
+        <h2>1. Data We Do NOT Collect</h2>
+        <p>
+          TabSnap does not operate any remote backend, analytics endpoint, crash reporter, or
+          advertising SDK. Specifically, TabSnap NEVER collects or transmits:
+        </p>
+        <ul>
+          <li>Your open tabs, URLs, tab titles, or browsing history</li>
+          <li>Your saved workspaces, safety snapshots, or whitelist domains</li>
+          <li>Website page contents, form inputs, cookies, or credentials</li>
+          <li>Personal identifiers, IP addresses, device fingerprints, or usage analytics</li>
+        </ul>
 
-      <h2>3. Local Data Stored on Your Device</h2>
-      <p>TabSnap stores the following data strictly on your local computer via <code>chrome.storage.local</code>:</p>
-      <ul>
-        <li><strong>Saved Workspaces:</strong> Workspace names, badge colors, tab URLs, tab titles, pinned flags, and tab group metadata that you explicitly choose to save.</li>
-        <li><strong>Safety Snapshots:</strong> Up to 5 rolling local window snapshots used exclusively for crash recovery and undo after workspace switches.</li>
-        <li><strong>Preferences &amp; Activity Timestamps:</strong> Your chosen inactivity timeout, theme preference, never-suspend domain whitelist, and transient tab last-active timestamps (automatically pruned when tabs close).</li>
-      </ul>
+        <h2>2. Zero Host Permissions &amp; Native Tab Suspension</h2>
+        <p>
+          Unlike traditional tab managers or legacy tab suspenders, TabSnap declares
+          <strong>zero <code>host_permissions</code></strong> and
+          <strong>zero <code>content_scripts</code></strong> in its Chrome Manifest V3
+          configuration. Chrome itself enforces that TabSnap cannot inspect or modify the DOM of any
+          website you visit.
+        </p>
+        <p>
+          To save memory, TabSnap uses Chrome's built-in <code>chrome.tabs.discard()</code> API
+          rather than redirecting your tabs to custom extension placeholder URLs. Your tabs retain
+          their original URLs inside Chrome and remain safe even if TabSnap is disabled or
+          uninstalled.
+        </p>
 
-      <h2>4. Permissions Explained</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Permission</th>
-            <th>Exact Purpose</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><code>tabs</code></td>
-            <td>List open tabs in the Side Panel, focus/close tabs, detect duplicate URLs, save/restore workspaces, and free memory via Chrome's native <code>chrome.tabs.discard()</code>.</td>
-          </tr>
-          <tr>
-            <td><code>tabGroups</code></td>
-            <td>Read and recreate native Chrome Tab Groups when grouping tabs by domain or restoring saved workspaces.</td>
-          </tr>
-          <tr>
-            <td><code>storage</code></td>
-            <td>Save your workspaces, rolling safety snapshots, settings, and inactivity timestamps locally in <code>chrome.storage.local</code>.</td>
-          </tr>
-          <tr>
-            <td><code>alarms</code></td>
-            <td>Run Manifest V3-compliant periodic auto-suspend checks and rolling safety snapshots even after the background service worker sleeps.</td>
-          </tr>
-          <tr>
-            <td><code>sidePanel</code></td>
-            <td>Display TabSnap in Chrome's built-in Side Panel alongside your browser window without covering web pages.</td>
-          </tr>
-        </tbody>
-      </table>
+        <h2>3. Local Data Stored on Your Device</h2>
+        <p>
+          TabSnap stores the following data strictly on your local computer via
+          <code>chrome.storage.local</code>:
+        </p>
+        <ul>
+          <li>
+            <strong>Saved Workspaces:</strong> Workspace names, badge colors, tab URLs, tab titles,
+            pinned flags, and tab group metadata that you explicitly choose to save.
+          </li>
+          <li>
+            <strong>Safety Snapshots:</strong> Up to 5 rolling local window snapshots used
+            exclusively for crash recovery and undo after workspace switches.
+          </li>
+          <li>
+            <strong>Preferences &amp; Activity Timestamps:</strong> Your chosen inactivity timeout,
+            theme preference, never-suspend domain whitelist, and transient tab last-active
+            timestamps (automatically pruned when tabs close).
+          </li>
+        </ul>
 
-      <h2>5. Your Control &amp; Data Deletion</h2>
-      <p>
-        Because all data lives locally on your machine, you have complete ownership at all times:
-      </p>
-      <ul>
-        <li><strong>Export:</strong> Export all workspaces and settings as a human-readable local JSON file anytime.</li>
-        <li><strong>Delete:</strong> Delete individual workspaces or snapshots inside TabSnap, or uninstall the extension to have Chrome automatically erase all local extension storage.</li>
-      </ul>
+        <h2>4. Permissions Explained</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Exact Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>tabs</code></td>
+                <td>
+                  List open tabs in the Side Panel, focus/close tabs, detect duplicate URLs,
+                  save/restore workspaces, and free memory via Chrome's native
+                  <code>chrome.tabs.discard()</code>.
+                </td>
+              </tr>
+              <tr>
+                <td><code>tabGroups</code></td>
+                <td>
+                  Read and recreate native Chrome Tab Groups when grouping tabs by domain or
+                  restoring saved workspaces.
+                </td>
+              </tr>
+              <tr>
+                <td><code>storage</code></td>
+                <td>
+                  Save your workspaces, rolling safety snapshots, settings, and inactivity
+                  timestamps locally in <code>chrome.storage.local</code>.
+                </td>
+              </tr>
+              <tr>
+                <td><code>alarms</code></td>
+                <td>
+                  Run Manifest V3-compliant periodic auto-suspend checks and rolling safety snapshots
+                  even after the background service worker sleeps.
+                </td>
+              </tr>
+              <tr>
+                <td><code>sidePanel</code></td>
+                <td>
+                  Display TabSnap in Chrome's built-in Side Panel alongside your browser window
+                  without covering web pages.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
 
-      <h2>6. Limited Use Compliance</h2>
-      <p>
-        TabSnap complies with the Chrome Web Store User Data Policy, including the Limited Use requirements. Tab metadata is accessed strictly in real time to perform user-initiated tab organization, workspace management, and memory saving.
-      </p>
+        <h2>5. Your Control &amp; Data Deletion</h2>
+        <p>
+          Because all data lives locally on your machine, you have complete ownership at all times:
+        </p>
+        <ul>
+          <li>
+            <strong>Export:</strong> Export all workspaces and settings as a human-readable local
+            JSON file anytime.
+          </li>
+          <li>
+            <strong>Delete:</strong> Delete individual workspaces or snapshots inside TabSnap, or
+            uninstall the extension to have Chrome automatically erase all local extension storage.
+          </li>
+        </ul>
 
-      <h2>7. Changes &amp; Contact</h2>
-      <p>
-        If future versions introduce optional paid upgrades or new capabilities, this Privacy Policy will be updated transparently prior to release. For privacy questions or support, please reach out via the support link listed on the TabSnap Chrome Web Store page.
-      </p>
+        <h2>6. Limited Use Compliance</h2>
+        <p>
+          TabSnap complies with the Chrome Web Store User Data Policy, including the Limited Use
+          requirements. Tab metadata is accessed strictly in real time to perform user-initiated tab
+          organization, workspace management, and memory saving.
+        </p>
 
-      <footer>
-        TabSnap &mdash; 100% Local Workspace &amp; Auto-Suspend Tab Manager for Chrome.
+        <h2>7. Changes &amp; Contact</h2>
+        <p>
+          If future versions introduce optional paid upgrades or new capabilities, this Privacy
+          Policy will be updated transparently prior to release. For privacy questions or support,
+          please reach out via the support link listed on the TabSnap Chrome Web Store page.
+        </p>
+      </article>
+
+      <footer class="site-footer">
+        <p>TabSnap &mdash; 100% Local Workspace &amp; Auto-Suspend Tab Manager for Chrome.</p>
+        <p class="footer-note">
+          <a href="../index.html">SnapTools</a> &middot; Static site &middot; Zero external scripts
+          or trackers
+        </p>
       </footer>
-    </article>
-  </main>
-</body>
+    </main>
+  </body>
 </html>
