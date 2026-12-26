@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TabLull — Privacy Policy</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <main class="page-doc">
+      <nav class="doc-nav" aria-label="Breadcrumb">
+        <a class="back-link" href="../index.html">
+          <span class="arrow" aria-hidden="true">&larr;</span> SnapTools
+        </a>
+        <span class="doc-product">TabLull</span>
+      </nav>
+
+      <article class="doc-content">
+        <header class="doc-header">
+          <p class="eyebrow">Zero Host Permissions &bull; 100% Local Storage</p>
+          <h1>TabLull Privacy Policy</h1>
+          <p class="doc-meta">
+            Effective Date: December 23, 2026 &bull; Applies to TabLull Chrome Extension (Manifest
+            V3)
+          </p>
+        </header>
+
+        <aside class="summary" aria-label="Summary">
+          <p>
+            <strong>Plain-English Summary:</strong> TabLull runs 100% locally inside your browser.
+            It requests <strong>zero host permissions</strong>, never injects scripts into web
+            pages, cannot read website content, has no cloud servers, and never collects, tracks,
+            sells, or transmits your browsing history, tabs, or workspaces anywhere.
+          </p>
+        </aside>
+
+        <h2>1. Data We Do NOT Collect</h2>
+        <p>
+          TabLull does not operate any remote backend, analytics endpoint, crash reporter, or
+          advertising SDK. Specifically, TabLull NEVER collects or transmits:
+        </p>
+        <ul>
+          <li>Your open tabs, URLs, tab titles, or browsing history</li>
+          <li>Your saved workspaces, safety snapshots, or whitelist domains</li>
+          <li>Website page contents, form inputs, cookies, or credentials</li>
+          <li>Personal identifiers, IP addresses, device fingerprints, or usage analytics</li>
+        </ul>
+
+        <h2>2. Zero Host Permissions &amp; Native Tab Suspension</h2>
+        <p>
+          Unlike traditional tab managers or legacy tab suspenders, TabLull declares
+          <strong>zero <code>host_permissions</code></strong> and
+          <strong>zero <code>content_scripts</code></strong> in its Chrome Manifest V3
+          configuration. Chrome itself enforces that TabLull cannot inspect or modify the DOM of any
+          website you visit.
+        </p>
+        <p>
+          To save memory, TabLull uses Chrome's built-in <code>chrome.tabs.discard()</code> API
+          rather than redirecting your tabs to custom extension placeholder URLs. Your tabs retain
+          their original URLs inside Chrome and remain safe even if TabLull is disabled or
+          uninstalled.
+        </p>
+
+        <h2>3. Local Data Stored on Your Device</h2>
+        <p>
+          TabLull stores the following data strictly on your local computer via
+          <code>chrome.storage.local</code>:
+        </p>
+        <ul>
+          <li>
+            <strong>Saved Workspaces:</strong> Workspace names, badge colors, tab URLs, tab titles,
+            pinned flags, and tab group metadata that you explicitly choose to save.
+          </li>
+          <li>
+            <strong>Safety Snapshots:</strong> Up to 5 rolling local window snapshots used
+            exclusively for crash recovery and undo after workspace switches.
+          </li>
+          <li>
+            <strong>Preferences &amp; Activity Timestamps:</strong> Your chosen inactivity timeout,
+            theme preference, never-suspend domain whitelist, and transient tab last-active
+            timestamps (automatically pruned when tabs close).
+          </li>
+        </ul>
+
+        <h2>4. Permissions Explained</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Exact Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>tabs</code></td>
+                <td>
+                  List open tabs in the Side Panel, focus/close tabs, detect duplicate URLs,
+                  save/restore workspaces, and free memory via Chrome's native
+                  <code>chrome.tabs.discard()</code>.
+                </td>
+              </tr>
+              <tr>
+                <td><code>tabGroups</code></td>
+                <td>
+                  Read and recreate native Chrome Tab Groups when grouping tabs by domain or
+                  restoring saved workspaces.
+                </td>
+              </tr>
+              <tr>
+                <td><code>storage</code></td>
+                <td>
+                  Save your workspaces, rolling safety snapshots, settings, and inactivity
+                  timestamps locally in <code>chrome.storage.local</code>.
+                </td>
+              </tr>
+              <tr>
+                <td><code>alarms</code></td>
+                <td>
+                  Run Manifest V3-compliant periodic auto-suspend checks and rolling safety snapshots
+                  even after the background service worker sleeps.
+                </td>
+              </tr>
+              <tr>
+                <td><code>sidePanel</code></td>
+                <td>
+                  Display TabLull in Chrome's built-in Side Panel alongside your browser window
+                  without covering web pages.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>5. Your Control &amp; Data Deletion</h2>
+        <p>
+          Because all data lives locally on your machine, you have complete ownership at all times:
+        </p>
+        <ul>
+          <li>
+            <strong>Export:</strong> Export all workspaces and settings as a human-readable local
+            JSON file anytime.
+          </li>
+          <li>
+            <strong>Delete:</strong> Delete individual workspaces or snapshots inside TabLull, or
+            uninstall the extension to have Chrome automatically erase all local extension storage.
+          </li>
+        </ul>
+
+        <h2>6. Limited Use Compliance</h2>
+        <p>
+          TabLull complies with the Chrome Web Store User Data Policy, including the Limited Use
+          requirements. Tab metadata is accessed strictly in real time to perform user-initiated tab
+          organization, workspace management, and memory saving.
+        </p>
+
+        <h2>7. Changes &amp; Contact</h2>
+        <p>
+          If future versions introduce optional paid upgrades or new capabilities, this Privacy
+          Policy will be updated transparently prior to release. For privacy questions or support,
+          please reach out via the support link listed on the TabLull Chrome Web Store page.
+        </p>
+      </article>
+
+      <footer class="site-footer">
+        <p>TabLull &mdash; 100% Local Workspace &amp; Auto-Suspend Tab Manager for Chrome.</p>
+        <p class="footer-note">
+          <a href="../index.html">SnapTools</a> &middot; Static site &middot; Zero external scripts
+          or trackers
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>

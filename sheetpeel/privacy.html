@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SheetPeel — Privacy Policy</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <main class="page-doc">
+      <nav class="doc-nav" aria-label="Breadcrumb">
+        <a class="back-link" href="../index.html">
+          <span class="arrow" aria-hidden="true">&larr;</span> SnapTools
+        </a>
+        <span class="doc-product">SheetPeel</span>
+      </nav>
+
+      <article class="doc-content">
+        <header class="doc-header">
+          <p class="eyebrow">100% Local Processing • Zero Cloud Uploads</p>
+          <h1>SheetPeel Privacy Policy</h1>
+          <p class="doc-meta">Effective Date: December 23, 2026 &nbsp;•&nbsp; Version 1.0</p>
+        </header>
+
+        <aside class="summary" aria-label="Summary">
+          <p>
+            <strong>Short version:</strong> SheetPeel runs entirely inside your browser. Every HTML
+            table, ARIA grid, and repeating list you preview, clean, or export (Excel
+            <code>.xlsx</code>, CSV, JSON, Markdown, or Google Sheets TSV) stays 100% on your
+            device. We never collect, transmit, log, or sell your browsing history or extracted
+            data.
+          </p>
+        </aside>
+
+        <h2>1. Data We Do Not Collect</h2>
+        <p>SheetPeel is designed with a strict local-first architecture:</p>
+        <ul>
+          <li>
+            <strong>No remote servers or cloud uploads:</strong> Page contents, tables, links, and
+            exported files are never sent to any external server.
+          </li>
+          <li>
+            <strong>No analytics or telemetry:</strong> SheetPeel contains zero tracking pixels,
+            crash-reporting beacons, Google Analytics, or advertising SDKs.
+          </li>
+          <li>
+            <strong>No user accounts:</strong> You do not need to create an account or sign in to
+            use SheetPeel.
+          </li>
+        </ul>
+
+        <h2>2. How SheetPeel Processes Page Content</h2>
+        <p>
+          When you open the SheetPeel Side Panel on a web page or click
+          <strong>Pick on Page</strong>, SheetPeel injects a local content script into the active
+          tab to read visible DOM table, ARIA grid, and repeating card structures. All cleaning
+          operations (number normalization, deduplication, transposing, column renaming) and file
+          generation (including native <code>.xlsx</code> workbooks) happen strictly in local
+          browser memory.
+        </p>
+
+        <h2>3. Local Storage Usage</h2>
+        <p>
+          SheetPeel uses Chrome's built-in <code>chrome.storage.local</code> exclusively on your
+          device to:
+        </p>
+        <ul>
+          <li>Remember your preferred UI theme (Light or Dark mode).</li>
+          <li>
+            Temporarily hand off your active table snapshot when you open the Full-Tab Workspace
+            view.
+          </li>
+        </ul>
+        <p>
+          This data never leaves your browser profile and is deleted immediately if you uninstall
+          the extension.
+        </p>
+
+        <h2>4. Permissions Explained</h2>
+        <ul>
+          <li>
+            <code>activeTab</code> &amp; <code>scripting</code>: Used only when you actively scan or
+            pick tables on the tab you are currently viewing.
+          </li>
+          <li>
+            <code>sidePanel</code>: Displays the live data preview, cleaning controls, and export
+            actions beside your webpage.
+          </li>
+          <li>
+            <code>storage</code>: Stores your local theme preference and temporary Full-Tab
+            Workspace snapshot.
+          </li>
+          <li>
+            <strong>Optional site access</strong> (<code>http://*/*</code>,
+            <code>https://*/*</code>): Requested only if you explicitly choose to enable persistent
+            access across multi-page navigation sessions. Single-page scanning works immediately via
+            <code>activeTab</code> without granting broad site permissions.
+          </li>
+        </ul>
+
+        <h2>5. Third-Party Services &amp; Future Optional Upgrades</h2>
+        <p>
+          SheetPeel v1.0 is completely free with zero external network calls. If optional paid plans
+          are introduced in a future update via ExtensionPay / Stripe, payment processing will be
+          handled solely by the payment processor and will never access or transmit any webpage or
+          exported table data.
+        </p>
+
+        <h2>6. Contact &amp; Support</h2>
+        <p>
+          If you have questions about this privacy policy or how SheetPeel handles local data,
+          please reach out through the official support link on the SheetPeel Chrome Web Store
+          listing page.
+        </p>
+      </article>
+
+      <footer class="site-footer">
+        <p>
+          SheetPeel Chrome Extension &mdash; Built for private, 100% local web table and list
+          extraction.
+        </p>
+        <p class="footer-note">
+          <a href="../index.html">SnapTools</a> &middot; Static site &middot; Zero external scripts
+          or trackers
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
